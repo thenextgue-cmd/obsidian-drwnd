@@ -1,0 +1,7 @@
+views:
+  - type: table
+    name: представление
+    groupBy:
+      property: file.tags
+      direction: ASC
+    summaries: {}
