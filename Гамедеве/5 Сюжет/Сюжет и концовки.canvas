@@ -1,671 +1,78 @@
 {
-	"nodes": [
-		{
-			"id": "399104b2e95c8fc6",
-			"type": "group",
-			"x": -40,
-			"y": -60,
-			"width": 2100,
-			"height": 360,
-			"label": "Пролог",
-			"color": "1"
-		},
-		{
-			"id": "30dc3bc24536a8b3",
-			"type": "group",
-			"x": -40,
-			"y": 430,
-			"width": 2100,
-			"height": 920,
-			"label": "Акт 1",
-			"color": "4"
-		},
-		{
-			"id": "d27d5640b08a14b0",
-			"type": "group",
-			"x": -40,
-			"y": 1480,
-			"width": 2100,
-			"height": 1150,
-			"label": "Акт 2",
-			"color": "4"
-		},
-		{
-			"id": "03d58315e36493fb",
-			"type": "group",
-			"x": -40,
-			"y": 2760,
-			"width": 2100,
-			"height": 1190,
-			"label": "Акт 3",
-			"color": "1"
-		},
-		{
-			"id": "8ffcc06ffb00fd5a",
-			"type": "group",
-			"x": -40,
-			"y": 4080,
-			"width": 2100,
-			"height": 1150,
-			"label": "Концовки",
-			"color": "6"
-		},
-		{
-			"id": "b812161bd4faeedc",
-			"type": "group",
-			"x": -40,
-			"y": 5360,
-			"width": 2100,
-			"height": 420,
-			"label": "Свободное место"
-		},
-		{
-			"id": "1f0f70bf2b5ad94c",
-			"type": "text",
-			"x": 700,
-			"y": 0,
-			"width": 620,
-			"height": 260,
-			"text": "## Пролог: Предыдущий\nИграешь опытным диггером. Силён, знаешь дорогу.\nПеребираешь и встаёшь тварью.\n\n**Дальше ты новичок. Первый заказ: вынуть из него то, что ты сам вживил.**",
-			"color": "1"
-		},
-		{
-			"id": "8a8bb7cd343aa2ad",
-			"type": "text",
-			"x": 700,
-			"y": 490,
-			"width": 620,
-			"height": 320,
-			"text": "## Акт 1. Норма\n\n| Кто | Чего хочет |\n|---|---|\n| Узел | порождения каждую неделю |\n| Орден | порождения на прибор |\n| Учётчик | чтобы ты вернулся. Или нет |",
-			"color": "4"
-		},
-		{
-			"id": "ff33f1b12213e021",
-			"type": "text",
-			"x": 700,
-			"y": 920,
-			"width": 620,
-			"height": 140,
-			"text": "## Кому порождения Предыдущего?",
-			"color": "3"
-		},
-		{
-			"id": "346b81a32e7007ec",
-			"type": "text",
-			"x": 0,
-			"y": 1170,
-			"width": 620,
-			"height": 140,
-			"text": "**Узлу**\nТалоны, пропуск к котлу.\nОрден запомнил",
-			"color": "5"
-		},
-		{
-			"id": "490b2834e65737c1",
-			"type": "text",
-			"x": 700,
-			"y": 1170,
-			"width": 620,
-			"height": 140,
-			"text": "**Ордену**\nПрибор сдвинулся.\nУчётчик слишком рад",
-			"color": "5"
-		},
-		{
-			"id": "6f207f8b5dfe1eeb",
-			"type": "text",
-			"x": 1400,
-			"y": 1170,
-			"width": 620,
-			"height": 120,
-			"text": "**Вживил себе**\nСила сразу. Учётчик записал и промолчал",
-			"color": "5"
-		},
-		{
-			"id": "693a9fdd4c2fd070",
-			"type": "text",
-			"x": 700,
-			"y": 1540,
-			"width": 620,
-			"height": 180,
-			"text": "## Акт 2. Лютая зима\nМорозы сильнее. Узел режет дозу и требует топлива.\nСтанция спорит: топить или мёрзнуть?",
-			"color": "4"
-		},
-		{
-			"id": "a95dcb8aebb202ef",
-			"type": "text",
-			"x": 0,
-			"y": 1830,
-			"width": 620,
-			"height": 200,
-			"text": "**С Кочегарами: топить**\n\n| Дало | Стоило |\n|---|---|\n| люди живы | снег, твари у стен |",
-			"color": "5"
-		},
-		{
-			"id": "62d7d5184b7a313d",
-			"type": "text",
-			"x": 700,
-			"y": 1830,
-			"width": 620,
-			"height": 200,
-			"text": "**С Узлом: по спискам**\n\n| Дало | Стоило |\n|---|---|\n| порядок | нижние этажи замёрзли |",
-			"color": "5"
-		},
-		{
-			"id": "9de2f0ae096702db",
-			"type": "text",
-			"x": 1400,
-			"y": 1830,
-			"width": 620,
-			"height": 200,
-			"text": "**С Мерзляками: гасить**\n\n| Дало | Стоило |\n|---|---|\n| тальк спит, тихо | старики и дети |",
-			"color": "5"
-		},
-		{
-			"id": "d5de679d452cb429",
-			"type": "text",
-			"x": 700,
-			"y": 2140,
-			"width": 620,
-			"height": 220,
-			"text": "## Журнал доз\nНапротив твоего имени доза на рейд, до которого ещё неделя.\nНапротив имён мёртвых то же самое",
-			"color": "1"
-		},
-		{
-			"id": "6caeba444797a281",
-			"type": "text",
-			"x": 0,
-			"y": 2470,
-			"width": 620,
-			"height": 120,
-			"text": "**Нашёл рано**\nМожно следить за Учётчиком и собирать доказательства",
-			"color": "5"
-		},
-		{
-			"id": "843eca7556234d9c",
-			"type": "text",
-			"x": 700,
-			"y": 2470,
-			"width": 620,
-			"height": 120,
-			"text": "**Нашёл поздно**\nУзел уже идёт. Времени на спор нет",
-			"color": "5"
-		},
-		{
-			"id": "6050b64b6ad6fa8f",
-			"type": "text",
-			"x": 1400,
-			"y": 2470,
-			"width": 620,
-			"height": 120,
-			"text": "**Не нашёл**\nУчётчик скажет сам, перед концом",
-			"color": "5"
-		},
-		{
-			"id": "9d607a663f3e9b0a",
-			"type": "text",
-			"x": 700,
-			"y": 2820,
-			"width": 620,
-			"height": 240,
-			"text": "## Акт 3. Оттепель\nУзел топит на полную, чтобы взять орден теплом: мёртвая ТЭЦ оттаивает.\n**Все диггеры, которых ты потерял, идут к котлу одной толпой**",
-			"color": "1"
-		},
-		{
-			"id": "255a5cac76855722",
-			"type": "text",
-			"x": 700,
-			"y": 3170,
-			"width": 620,
-			"height": 240,
-			"text": "## Прибор заработал\nПоказал то, чего не ждал никто:\n**предел падает у всех, каждый год.**\nКогда-нибудь хватит одного вдоха.\nГлухих теперь тоже берёт",
-			"color": "6"
-		},
-		{
-			"id": "74d502a7131cdac9",
-			"type": "text",
-			"x": 700,
-			"y": 3520,
-			"width": 620,
-			"height": 140,
-			"text": "## Что делаешь с журналом?",
-			"color": "3"
-		},
-		{
-			"id": "8ddf878039b70767",
-			"type": "text",
-			"x": 0,
-			"y": 3770,
-			"width": 620,
-			"height": 140,
-			"text": "**Показал ордену**\nПоверят, если ты носил им порождения и не бросал своих.\nОрден судит Учётчика сам",
-			"color": "5"
-		},
-		{
-			"id": "c0828e0381730bef",
-			"type": "text",
-			"x": 700,
-			"y": 3770,
-			"width": 620,
-			"height": 120,
-			"text": "**Промолчал**\nОстался с Учётчиком вдвоём",
-			"color": "5"
-		},
-		{
-			"id": "fac989447cad2edb",
-			"type": "text",
-			"x": 1400,
-			"y": 3770,
-			"width": 620,
-			"height": 120,
-			"text": "**Отдал Узлу**\nОрдена к утру нет",
-			"color": "5"
-		},
-		{
-			"id": "ec6ef230f1828039",
-			"type": "text",
-			"x": 0,
-			"y": 4140,
-			"width": 620,
-			"height": 160,
-			"text": "## Прибор раздать?\nНедоделан: раздать можно, но он врёт",
-			"color": "3"
-		},
-		{
-			"id": "72baa9d520b127dd",
-			"type": "text",
-			"x": 700,
-			"y": 4140,
-			"width": 620,
-			"height": 180,
-			"text": "## Следующий\nНовичок протягивает руку.\nДозу отмеряешь ты",
-			"color": "6"
-		},
-		{
-			"id": "1d665b9b1467944c",
-			"type": "text",
-			"x": 1400,
-			"y": 4140,
-			"width": 620,
-			"height": 160,
-			"text": "## Прибор раздать?\nНедоделан: раздать можно, но он врёт",
-			"color": "3"
-		},
-		{
-			"id": "cd3dc8b6cffb41e4",
-			"type": "text",
-			"x": 0,
-			"y": 4430,
-			"width": 620,
-			"height": 180,
-			"text": "## Поровну\nКлассов нет. Каждый знает свой предел.\nМногие всё равно перебрали: теперь сами",
-			"color": "4"
-		},
-		{
-			"id": "7ed21b04c0dcde1c",
-			"type": "text",
-			"x": 1400,
-			"y": 4430,
-			"width": 620,
-			"height": 180,
-			"text": "## Ничьи\nОрдена нет, прибор ходит по рукам.\nСвобода и резня за банку",
-			"color": "4"
-		},
-		{
-			"id": "68a9e49bbc88c020",
-			"type": "text",
-			"x": 0,
-			"y": 4720,
-			"width": 620,
-			"height": 180,
-			"text": "## Новый Узел\nПорядок, тепло, чистые списки.\nШтампы ставит уже орден",
-			"color": "4"
-		},
-		{
-			"id": "38de3f7d221a2910",
-			"type": "text",
-			"x": 1400,
-			"y": 4720,
-			"width": 620,
-			"height": 180,
-			"text": "## Мороз\nПрибор разбит, котёл погас.\nСнег впервые перестал. Почти никого",
-			"color": "4"
-		},
-		{
-			"id": "6845b7dc0f2f049e",
-			"type": "text",
-			"x": 700,
-			"y": 5010,
-			"width": 620,
-			"height": 180,
-			"text": "## Часть 2 начинается с вранья\nНа другой станции рассказывают про твою.\nКаждый своё. Каноном не становится ничего",
-			"color": "6"
-		},
-		{
-			"id": "bd19836ddb62c11c",
-			"type": "text",
-			"x": 0,
-			"y": 5420,
-			"width": 620,
-			"height": 320,
-			"text": "## Мои сцены\n\n| Сцена | Где | Зачем |\n|---|---|---|\n|  |  |  |\n|  |  |  |\n|  |  |  |"
-		},
-		{
-			"id": "3667f6a0c9749075",
-			"type": "text",
-			"x": 700,
-			"y": 5420,
-			"width": 620,
-			"height": 320,
-			"text": "## Другие развилки\n\n| Выбор | Дало | Стоило |\n|---|---|---|\n|  |  |  |\n|  |  |  |\n|  |  |  |"
-		},
-		{
-			"id": "1779cf3aa50c413a",
-			"type": "text",
-			"x": 1400,
-			"y": 5420,
-			"width": 620,
-			"height": 320,
-			"text": "## Слухи для части 2\n\n| Кто говорит | Что врёт | Где правда |\n|---|---|---|\n|  |  |  |\n|  |  |  |\n|  |  |  |"
-		},
-		{
-			"id": "5a7b1c2d3e4f6071",
-			"type": "text",
-			"x": 700,
-			"y": -420,
-			"width": 620,
-			"height": 260,
-			"color": "1",
-			"text": "## Склад, не план\nЖурнал доз вычеркнут, концовки отложены.\nНовый стержень в заметке [[Сюжет и концовки]]: станция греется своими."
-		},
-		{
-			"id": "a3fd054c23861cb9",
-			"type": "text",
-			"x": -40,
-			"y": -660,
-			"width": 640,
-			"height": 140,
-			"text": "**Шаг 12 из 12. Сюжет, схема**\n\nЗаметка: [[Сюжет и концовки]]\n\n← [[Безумие.canvas|Безумие]] · [[Начни здесь.canvas|карта]] · [[Мастерская механик.canvas|Мастерская механик]] →",
-			"color": "5"
-		}
+	"nodes":[
+		{"id":"399104b2e95c8fc6","type":"group","x":-40,"y":-60,"width":2100,"height":360,"label":"Пролог","color":"1"},
+		{"id":"30dc3bc24536a8b3","type":"group","x":-40,"y":430,"width":2100,"height":920,"label":"Акт 1","color":"4"},
+		{"id":"d27d5640b08a14b0","type":"group","x":-40,"y":1480,"width":2100,"height":1150,"label":"Акт 2","color":"4"},
+		{"id":"03d58315e36493fb","type":"group","x":-40,"y":2760,"width":2100,"height":1190,"label":"Акт 3","color":"1"},
+		{"id":"8ffcc06ffb00fd5a","type":"group","x":-40,"y":4080,"width":2100,"height":1150,"label":"Концовки","color":"6"},
+		{"id":"b812161bd4faeedc","type":"group","x":-40,"y":5360,"width":2100,"height":420,"label":"Свободное место"},
+		{"id":"1f0f70bf2b5ad94c","type":"text","x":700,"y":0,"width":620,"height":260,"text":"## Пролог: Предыдущий\nИграешь опытным диггером. Силён, знаешь дорогу.\nПеребираешь и встаёшь тварью.\n\n**Дальше ты новичок. Первый заказ: вынуть из него то, что ты сам вживил.**","color":"1"},
+		{"id":"8a8bb7cd343aa2ad","type":"text","x":700,"y":490,"width":620,"height":320,"text":"## Акт 1. Норма\n\n| Кто | Чего хочет |\n|---|---|\n| Узел | порождения каждую неделю |\n| Орден | порождения на прибор |\n| Учётчик | чтобы ты вернулся. Или нет |","color":"4"},
+		{"id":"ff33f1b12213e021","type":"text","x":700,"y":920,"width":620,"height":140,"text":"## Кому порождения Предыдущего?","color":"3"},
+		{"id":"346b81a32e7007ec","type":"text","x":0,"y":1170,"width":620,"height":140,"text":"**Узлу**\nТалоны, пропуск к котлу.\nОрден запомнил","color":"5"},
+		{"id":"490b2834e65737c1","type":"text","x":700,"y":1170,"width":620,"height":140,"text":"**Ордену**\nПрибор сдвинулся.\nУчётчик слишком рад","color":"5"},
+		{"id":"6f207f8b5dfe1eeb","type":"text","x":1400,"y":1170,"width":620,"height":120,"text":"**Вживил себе**\nСила сразу. Учётчик записал и промолчал","color":"5"},
+		{"id":"693a9fdd4c2fd070","type":"text","x":700,"y":1540,"width":620,"height":180,"text":"## Акт 2. Лютая зима\nМорозы сильнее. Узел режет дозу и требует топлива.\nСтанция спорит: топить или мёрзнуть?","color":"4"},
+		{"id":"a95dcb8aebb202ef","type":"text","x":0,"y":1830,"width":620,"height":200,"text":"**С Кочегарами: топить**\n\n| Дало | Стоило |\n|---|---|\n| люди живы | снег, твари у стен |","color":"5"},
+		{"id":"62d7d5184b7a313d","type":"text","x":700,"y":1830,"width":620,"height":200,"text":"**С Узлом: по спискам**\n\n| Дало | Стоило |\n|---|---|\n| порядок | нижние этажи замёрзли |","color":"5"},
+		{"id":"9de2f0ae096702db","type":"text","x":1400,"y":1830,"width":620,"height":200,"text":"**С Мерзляками: гасить**\n\n| Дало | Стоило |\n|---|---|\n| тальк спит, тихо | старики и дети |","color":"5"},
+		{"id":"d5de679d452cb429","type":"text","x":700,"y":2140,"width":620,"height":220,"text":"## Журнал доз\nНапротив твоего имени доза на рейд, до которого ещё неделя.\nНапротив имён мёртвых то же самое","color":"1"},
+		{"id":"6caeba444797a281","type":"text","x":0,"y":2470,"width":620,"height":120,"text":"**Нашёл рано**\nМожно следить за Учётчиком и собирать доказательства","color":"5"},
+		{"id":"843eca7556234d9c","type":"text","x":700,"y":2470,"width":620,"height":120,"text":"**Нашёл поздно**\nУзел уже идёт. Времени на спор нет","color":"5"},
+		{"id":"6050b64b6ad6fa8f","type":"text","x":1400,"y":2470,"width":620,"height":120,"text":"**Не нашёл**\nУчётчик скажет сам, перед концом","color":"5"},
+		{"id":"9d607a663f3e9b0a","type":"text","x":700,"y":2820,"width":620,"height":240,"text":"## Акт 3. Оттепель\nУзел топит на полную, чтобы взять орден теплом: мёртвая ТЭЦ оттаивает.\n**Все диггеры, которых ты потерял, идут к котлу одной толпой**","color":"1"},
+		{"id":"255a5cac76855722","type":"text","x":700,"y":3170,"width":620,"height":240,"text":"## Прибор заработал\nПоказал то, чего не ждал никто:\n**предел падает у всех, каждый год.**\nКогда-нибудь хватит одного вдоха.\nГлухих теперь тоже берёт","color":"6"},
+		{"id":"74d502a7131cdac9","type":"text","x":700,"y":3520,"width":620,"height":140,"text":"## Что делаешь с журналом?","color":"3"},
+		{"id":"8ddf878039b70767","type":"text","x":0,"y":3770,"width":620,"height":140,"text":"**Показал ордену**\nПоверят, если ты носил им порождения и не бросал своих.\nОрден судит Учётчика сам","color":"5"},
+		{"id":"c0828e0381730bef","type":"text","x":700,"y":3770,"width":620,"height":120,"text":"**Промолчал**\nОстался с Учётчиком вдвоём","color":"5"},
+		{"id":"fac989447cad2edb","type":"text","x":1400,"y":3770,"width":620,"height":120,"text":"**Отдал Узлу**\nОрдена к утру нет","color":"5"},
+		{"id":"ec6ef230f1828039","type":"text","x":0,"y":4140,"width":620,"height":160,"text":"## Прибор раздать?\nНедоделан: раздать можно, но он врёт","color":"3"},
+		{"id":"72baa9d520b127dd","type":"text","x":700,"y":4140,"width":620,"height":180,"text":"## Следующий\nНовичок протягивает руку.\nДозу отмеряешь ты","color":"6"},
+		{"id":"1d665b9b1467944c","type":"text","x":1400,"y":4140,"width":620,"height":160,"text":"## Прибор раздать?\nНедоделан: раздать можно, но он врёт","color":"3"},
+		{"id":"cd3dc8b6cffb41e4","type":"text","x":0,"y":4430,"width":620,"height":180,"text":"## Поровну\nКлассов нет. Каждый знает свой предел.\nМногие всё равно перебрали: теперь сами","color":"4"},
+		{"id":"7ed21b04c0dcde1c","type":"text","x":1400,"y":4430,"width":620,"height":180,"text":"## Ничьи\nОрдена нет, прибор ходит по рукам.\nСвобода и резня за банку","color":"4"},
+		{"id":"68a9e49bbc88c020","type":"text","x":0,"y":4720,"width":620,"height":180,"text":"## Новый Узел\nПорядок, тепло, чистые списки.\nШтампы ставит уже орден","color":"4"},
+		{"id":"38de3f7d221a2910","type":"text","x":1400,"y":4720,"width":620,"height":180,"text":"## Мороз\nПрибор разбит, котёл погас.\nСнег впервые перестал. Почти никого","color":"4"},
+		{"id":"6845b7dc0f2f049e","type":"text","x":700,"y":5010,"width":620,"height":180,"text":"## Часть 2 начинается с вранья\nНа другой станции рассказывают про твою.\nКаждый своё. Каноном не становится ничего","color":"6"},
+		{"id":"bd19836ddb62c11c","type":"text","x":0,"y":5420,"width":620,"height":320,"text":"## Мои сцены\n\n| Сцена | Где | Зачем |\n|---|---|---|\n|  |  |  |\n|  |  |  |\n|  |  |  |"},
+		{"id":"3667f6a0c9749075","type":"text","x":700,"y":5420,"width":620,"height":320,"text":"## Другие развилки\n\n| Выбор | Дало | Стоило |\n|---|---|---|\n|  |  |  |\n|  |  |  |\n|  |  |  |"},
+		{"id":"1779cf3aa50c413a","type":"text","x":1400,"y":5420,"width":620,"height":320,"text":"## Слухи для части 2\n\n| Кто говорит | Что врёт | Где правда |\n|---|---|---|\n|  |  |  |\n|  |  |  |\n|  |  |  |"},
+		{"id":"5a7b1c2d3e4f6071","type":"text","x":700,"y":-420,"width":620,"height":260,"color":"1","text":"## Склад, не план\nЖурнал доз вычеркнут, концовки отложены.\nНовый стержень в заметке [[Сюжет и концовки]]: станция греется своими."},
+		{"id":"a3fd054c23861cb9","type":"text","x":-40,"y":-660,"width":640,"height":140,"text":"**Шаг 12 из 12. Сюжет, схема**\n\nЗаметка: [[Сюжет и концовки]]\n\n← [[Безумие.canvas|Безумие]] · [[Начни здесь.canvas|карта]] · [[Мастерская механик.canvas|Мастерская механик]] →","color":"5"}
 	],
-	"edges": [
-		{
-			"id": "91bd048c88cb06cb",
-			"fromNode": "1f0f70bf2b5ad94c",
-			"fromSide": "bottom",
-			"toNode": "8a8bb7cd343aa2ad",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "dce4af6ead90d0e8",
-			"fromNode": "8a8bb7cd343aa2ad",
-			"fromSide": "bottom",
-			"toNode": "ff33f1b12213e021",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "3f18ea55b6ade653",
-			"fromNode": "ff33f1b12213e021",
-			"fromSide": "bottom",
-			"toNode": "346b81a32e7007ec",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"label": "талоны"
-		},
-		{
-			"id": "5c589ba902b4471f",
-			"fromNode": "ff33f1b12213e021",
-			"fromSide": "bottom",
-			"toNode": "490b2834e65737c1",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"label": "устав"
-		},
-		{
-			"id": "d77e4c316a329ed5",
-			"fromNode": "ff33f1b12213e021",
-			"fromSide": "bottom",
-			"toNode": "6f207f8b5dfe1eeb",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"label": "себе"
-		},
-		{
-			"id": "98fb147b5dbecad4",
-			"fromNode": "346b81a32e7007ec",
-			"fromSide": "bottom",
-			"toNode": "693a9fdd4c2fd070",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "96cb7e9a9691e802",
-			"fromNode": "490b2834e65737c1",
-			"fromSide": "bottom",
-			"toNode": "693a9fdd4c2fd070",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "d7bcff55a45578ed",
-			"fromNode": "6f207f8b5dfe1eeb",
-			"fromSide": "bottom",
-			"toNode": "693a9fdd4c2fd070",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "8e508c40dece7d69",
-			"fromNode": "693a9fdd4c2fd070",
-			"fromSide": "bottom",
-			"toNode": "a95dcb8aebb202ef",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"label": "топить"
-		},
-		{
-			"id": "643c8f0b749beca5",
-			"fromNode": "693a9fdd4c2fd070",
-			"fromSide": "bottom",
-			"toNode": "62d7d5184b7a313d",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"label": "делить"
-		},
-		{
-			"id": "fc659883128679d1",
-			"fromNode": "693a9fdd4c2fd070",
-			"fromSide": "bottom",
-			"toNode": "9de2f0ae096702db",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"label": "гасить"
-		},
-		{
-			"id": "ee663e661ffacba3",
-			"fromNode": "a95dcb8aebb202ef",
-			"fromSide": "bottom",
-			"toNode": "d5de679d452cb429",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "1b6d6333e4fa7ca4",
-			"fromNode": "62d7d5184b7a313d",
-			"fromSide": "bottom",
-			"toNode": "d5de679d452cb429",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "d873ac14073a2da3",
-			"fromNode": "9de2f0ae096702db",
-			"fromSide": "bottom",
-			"toNode": "d5de679d452cb429",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "a879d16e112f7782",
-			"fromNode": "d5de679d452cb429",
-			"fromSide": "bottom",
-			"toNode": "6caeba444797a281",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "c56b31091518590c",
-			"fromNode": "d5de679d452cb429",
-			"fromSide": "bottom",
-			"toNode": "843eca7556234d9c",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "51a4f4f70615be35",
-			"fromNode": "d5de679d452cb429",
-			"fromSide": "bottom",
-			"toNode": "6050b64b6ad6fa8f",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "7250aa63521a7813",
-			"fromNode": "6caeba444797a281",
-			"fromSide": "bottom",
-			"toNode": "9d607a663f3e9b0a",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "21b8b9c5fe5b10d5",
-			"fromNode": "843eca7556234d9c",
-			"fromSide": "bottom",
-			"toNode": "9d607a663f3e9b0a",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "268ae1b56df1ca1c",
-			"fromNode": "6050b64b6ad6fa8f",
-			"fromSide": "bottom",
-			"toNode": "9d607a663f3e9b0a",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "fe42a1ff9648081b",
-			"fromNode": "9d607a663f3e9b0a",
-			"fromSide": "bottom",
-			"toNode": "255a5cac76855722",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "c826f37c72d7fdc7",
-			"fromNode": "255a5cac76855722",
-			"fromSide": "bottom",
-			"toNode": "74d502a7131cdac9",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "e9844ab7735b5c2c",
-			"fromNode": "74d502a7131cdac9",
-			"fromSide": "bottom",
-			"toNode": "8ddf878039b70767",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"label": "спасти"
-		},
-		{
-			"id": "578e4c5088313eec",
-			"fromNode": "74d502a7131cdac9",
-			"fromSide": "bottom",
-			"toNode": "c0828e0381730bef",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"label": "понять"
-		},
-		{
-			"id": "0d425cf10c23d666",
-			"fromNode": "74d502a7131cdac9",
-			"fromSide": "bottom",
-			"toNode": "fac989447cad2edb",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"label": "проклясть"
-		},
-		{
-			"id": "8989091a43ccd100",
-			"fromNode": "8ddf878039b70767",
-			"fromSide": "bottom",
-			"toNode": "fac989447cad2edb",
-			"toSide": "bottom",
-			"toEnd": "arrow",
-			"label": "не поверили",
-			"color": "1"
-		},
-		{
-			"id": "17f4c434abd791cf",
-			"fromNode": "8ddf878039b70767",
-			"fromSide": "bottom",
-			"toNode": "ec6ef230f1828039",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "d2eeed26d7688470",
-			"fromNode": "c0828e0381730bef",
-			"fromSide": "bottom",
-			"toNode": "72baa9d520b127dd",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "4551e0b7311c44b1",
-			"fromNode": "fac989447cad2edb",
-			"fromSide": "bottom",
-			"toNode": "1d665b9b1467944c",
-			"toSide": "top",
-			"toEnd": "arrow"
-		},
-		{
-			"id": "89f9761e7e20b604",
-			"fromNode": "ec6ef230f1828039",
-			"fromSide": "bottom",
-			"toNode": "cd3dc8b6cffb41e4",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"label": "да"
-		},
-		{
-			"id": "06e350ed9a67297d",
-			"fromNode": "ec6ef230f1828039",
-			"fromSide": "left",
-			"toNode": "68a9e49bbc88c020",
-			"toSide": "left",
-			"toEnd": "arrow",
-			"label": "нет"
-		},
-		{
-			"id": "e65164a36120bbec",
-			"fromNode": "1d665b9b1467944c",
-			"fromSide": "bottom",
-			"toNode": "7ed21b04c0dcde1c",
-			"toSide": "top",
-			"toEnd": "arrow",
-			"label": "да"
-		},
-		{
-			"id": "80e6cb045383d6b0",
-			"fromNode": "1d665b9b1467944c",
-			"fromSide": "right",
-			"toNode": "38de3f7d221a2910",
-			"toSide": "right",
-			"toEnd": "arrow",
-			"label": "нет"
-		}
+	"edges":[
+		{"id":"91bd048c88cb06cb","fromNode":"1f0f70bf2b5ad94c","fromSide":"bottom","toNode":"8a8bb7cd343aa2ad","toSide":"top","toEnd":"arrow"},
+		{"id":"dce4af6ead90d0e8","fromNode":"8a8bb7cd343aa2ad","fromSide":"bottom","toNode":"ff33f1b12213e021","toSide":"top","toEnd":"arrow"},
+		{"id":"3f18ea55b6ade653","fromNode":"ff33f1b12213e021","fromSide":"bottom","toNode":"346b81a32e7007ec","toSide":"top","toEnd":"arrow","label":"талоны"},
+		{"id":"5c589ba902b4471f","fromNode":"ff33f1b12213e021","fromSide":"bottom","toNode":"490b2834e65737c1","toSide":"top","toEnd":"arrow","label":"устав"},
+		{"id":"d77e4c316a329ed5","fromNode":"ff33f1b12213e021","fromSide":"bottom","toNode":"6f207f8b5dfe1eeb","toSide":"top","toEnd":"arrow","label":"себе"},
+		{"id":"98fb147b5dbecad4","fromNode":"346b81a32e7007ec","fromSide":"bottom","toNode":"693a9fdd4c2fd070","toSide":"top","toEnd":"arrow"},
+		{"id":"96cb7e9a9691e802","fromNode":"490b2834e65737c1","fromSide":"bottom","toNode":"693a9fdd4c2fd070","toSide":"top","toEnd":"arrow"},
+		{"id":"d7bcff55a45578ed","fromNode":"6f207f8b5dfe1eeb","fromSide":"bottom","toNode":"693a9fdd4c2fd070","toSide":"top","toEnd":"arrow"},
+		{"id":"8e508c40dece7d69","fromNode":"693a9fdd4c2fd070","fromSide":"bottom","toNode":"a95dcb8aebb202ef","toSide":"top","toEnd":"arrow","label":"топить"},
+		{"id":"643c8f0b749beca5","fromNode":"693a9fdd4c2fd070","fromSide":"bottom","toNode":"62d7d5184b7a313d","toSide":"top","toEnd":"arrow","label":"делить"},
+		{"id":"fc659883128679d1","fromNode":"693a9fdd4c2fd070","fromSide":"bottom","toNode":"9de2f0ae096702db","toSide":"top","toEnd":"arrow","label":"гасить"},
+		{"id":"ee663e661ffacba3","fromNode":"a95dcb8aebb202ef","fromSide":"bottom","toNode":"d5de679d452cb429","toSide":"top","toEnd":"arrow"},
+		{"id":"1b6d6333e4fa7ca4","fromNode":"62d7d5184b7a313d","fromSide":"bottom","toNode":"d5de679d452cb429","toSide":"top","toEnd":"arrow"},
+		{"id":"d873ac14073a2da3","fromNode":"9de2f0ae096702db","fromSide":"bottom","toNode":"d5de679d452cb429","toSide":"top","toEnd":"arrow"},
+		{"id":"a879d16e112f7782","fromNode":"d5de679d452cb429","fromSide":"bottom","toNode":"6caeba444797a281","toSide":"top","toEnd":"arrow"},
+		{"id":"c56b31091518590c","fromNode":"d5de679d452cb429","fromSide":"bottom","toNode":"843eca7556234d9c","toSide":"top","toEnd":"arrow"},
+		{"id":"51a4f4f70615be35","fromNode":"d5de679d452cb429","fromSide":"bottom","toNode":"6050b64b6ad6fa8f","toSide":"top","toEnd":"arrow"},
+		{"id":"7250aa63521a7813","fromNode":"6caeba444797a281","fromSide":"bottom","toNode":"9d607a663f3e9b0a","toSide":"top","toEnd":"arrow"},
+		{"id":"21b8b9c5fe5b10d5","fromNode":"843eca7556234d9c","fromSide":"bottom","toNode":"9d607a663f3e9b0a","toSide":"top","toEnd":"arrow"},
+		{"id":"268ae1b56df1ca1c","fromNode":"6050b64b6ad6fa8f","fromSide":"bottom","toNode":"9d607a663f3e9b0a","toSide":"top","toEnd":"arrow"},
+		{"id":"fe42a1ff9648081b","fromNode":"9d607a663f3e9b0a","fromSide":"bottom","toNode":"255a5cac76855722","toSide":"top","toEnd":"arrow"},
+		{"id":"c826f37c72d7fdc7","fromNode":"255a5cac76855722","fromSide":"bottom","toNode":"74d502a7131cdac9","toSide":"top","toEnd":"arrow"},
+		{"id":"e9844ab7735b5c2c","fromNode":"74d502a7131cdac9","fromSide":"bottom","toNode":"8ddf878039b70767","toSide":"top","toEnd":"arrow","label":"спасти"},
+		{"id":"578e4c5088313eec","fromNode":"74d502a7131cdac9","fromSide":"bottom","toNode":"c0828e0381730bef","toSide":"top","toEnd":"arrow","label":"понять"},
+		{"id":"0d425cf10c23d666","fromNode":"74d502a7131cdac9","fromSide":"bottom","toNode":"fac989447cad2edb","toSide":"top","toEnd":"arrow","label":"проклясть"},
+		{"id":"8989091a43ccd100","fromNode":"8ddf878039b70767","fromSide":"bottom","toNode":"fac989447cad2edb","toSide":"bottom","toEnd":"arrow","label":"не поверили","color":"1"},
+		{"id":"17f4c434abd791cf","fromNode":"8ddf878039b70767","fromSide":"bottom","toNode":"ec6ef230f1828039","toSide":"top","toEnd":"arrow"},
+		{"id":"d2eeed26d7688470","fromNode":"c0828e0381730bef","fromSide":"bottom","toNode":"72baa9d520b127dd","toSide":"top","toEnd":"arrow"},
+		{"id":"4551e0b7311c44b1","fromNode":"fac989447cad2edb","fromSide":"bottom","toNode":"1d665b9b1467944c","toSide":"top","toEnd":"arrow"},
+		{"id":"89f9761e7e20b604","fromNode":"ec6ef230f1828039","fromSide":"bottom","toNode":"cd3dc8b6cffb41e4","toSide":"top","toEnd":"arrow","label":"да"},
+		{"id":"06e350ed9a67297d","fromNode":"ec6ef230f1828039","fromSide":"left","toNode":"68a9e49bbc88c020","toSide":"left","toEnd":"arrow","label":"нет"},
+		{"id":"e65164a36120bbec","fromNode":"1d665b9b1467944c","fromSide":"bottom","toNode":"7ed21b04c0dcde1c","toSide":"top","toEnd":"arrow","label":"да"},
+		{"id":"80e6cb045383d6b0","fromNode":"1d665b9b1467944c","fromSide":"right","toNode":"38de3f7d221a2910","toSide":"right","toEnd":"arrow","label":"нет"}
 	]
 }
