@@ -1,0 +1,74 @@
+filters:
+  and:
+    - 'file.hasTag("порождение")'
+formulas:
+  череп: 'if(note["угроза"] >= 4, "☠☠☠", if(note["угроза"] >= 3, "☠☠", "☠"))'
+  пусто: 'if(note["кем_был"], "", "кем был?") + if(note["попаданий"], "", " попаданий?") + if(note["шанс_врождения"], "", " шанс?")'
+properties:
+  note.стая:
+    displayName: "Место в стае"
+  note.врождение:
+    displayName: "Врождение"
+  note.где_растёт:
+    displayName: "Где растёт"
+  note.место:
+    displayName: "Обитает"
+  note.кем_был:
+    displayName: "Кем был"
+  note.попаданий:
+    displayName: "Попаданий"
+  note.шанс_врождения:
+    displayName: "Шанс, %"
+  note.статус:
+    displayName: "Статус"
+  formula.череп:
+    displayName: "Угроза"
+  formula.пусто:
+    displayName: "Дописать"
+views:
+  - type: table
+    name: "Все твари"
+    order:
+      - file.name
+      - formula.череп
+      - стая
+      - врождение
+      - где_растёт
+      - место
+      - кем_был
+      - попаданий
+      - шанс_врождения
+      - статус
+    sort:
+      - property: угроза
+        direction: DESC
+  - type: table
+    name: "Чего не хватает"
+    filters:
+      or:
+        - '!note["кем_был"]'
+        - '!note["попаданий"]'
+        - '!note["шанс_врождения"]'
+    order:
+      - file.name
+      - formula.пусто
+  - type: cards
+    name: "Карточки"
+    order:
+      - file.name
+      - formula.череп
+      - стая
+      - врождение
+      - место
+  - type: kanban
+    name: "Доска"
+    groupBy:
+      property: note.статус
+      direction: ASC
+    groupOrder:
+      - черновик
+      - в работе
+      - канон
+    order:
+      - file.name
+      - врождение
