@@ -129,6 +129,7 @@
 		{"id":"6e5f411808fce453","fromNode":"987cc44d13b1c967","fromSide":"bottom","toNode":"cee6466fb97aa3c7","toSide":"top","label":"прибор"},
 		{"id":"915abc65cb4afb9f","fromNode":"6aa1f78747387fdb","fromSide":"right","toNode":"cee6466fb97aa3c7","toSide":"left","label":"кому сдал"},
 		{"id":"bf5b47651920d786","fromNode":"d137fc63f0f1cf82","fromSide":"bottom","toNode":"a210f16dee823ddc","toSide":"top","label":"слышно раньше"},
-		{"id":"4a7dde7d3b570654","fromNode":"cee6466fb97aa3c7","fromSide":"right","toNode":"a210f16dee823ddc","toSide":"left","label":"что вспомнит"}
+		{"id":"4a7dde7d3b570654","fromNode":"cee6466fb97aa3c7","fromSide":"right","toNode":"a210f16dee823ddc","toSide":"left","label":"что вспомнит"},
+		{"id":"9d9c99e9cf9238a0","fromNode":"f0bc2801fde53815","fromSide":"bottom","toNode":"294025bcfc466d8c","toSide":"left"}
 	]
 }
