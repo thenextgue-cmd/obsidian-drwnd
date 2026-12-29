@@ -1,33 +1,33 @@
 filters:
   and:
-    - 'file.hasTag("порождение")'
+    - file.hasTag("порождение")
 formulas:
-  череп: 'if(note["угроза"] >= 4, "☠☠☠", if(note["угроза"] >= 3, "☠☠", "☠"))'
-  пусто: 'if(note["кем_был"], "", "кем был?") + if(note["попаданий"], "", " попаданий?") + if(note["шанс_врождения"], "", " шанс?")'
+  череп: if(note["угроза"] >= 4, "☠☠☠", if(note["угроза"] >= 3, "☠☠", "☠"))
+  пусто: if(note["кем_был"], "", "кем был?") + if(note["попаданий"], "", " попаданий?") + if(note["шанс_врождения"], "", " шанс?")
 properties:
   note.стая:
-    displayName: "Место в стае"
+    displayName: Место в стае
   note.врождение:
-    displayName: "Врождение"
+    displayName: Врождение
   note.где_растёт:
-    displayName: "Где растёт"
+    displayName: Где растёт
   note.место:
-    displayName: "Обитает"
+    displayName: Обитает
   note.кем_был:
-    displayName: "Кем был"
+    displayName: Кем был
   note.попаданий:
-    displayName: "Попаданий"
+    displayName: Попаданий
   note.шанс_врождения:
-    displayName: "Шанс, %"
+    displayName: Шанс, %
   note.статус:
-    displayName: "Статус"
+    displayName: Статус
   formula.череп:
-    displayName: "Угроза"
+    displayName: Угроза
   formula.пусто:
-    displayName: "Дописать"
+    displayName: Дописать
 views:
   - type: table
-    name: "Все твари"
+    name: Все твари
     order:
       - file.name
       - formula.череп
@@ -43,7 +43,7 @@ views:
       - property: угроза
         direction: DESC
   - type: table
-    name: "Чего не хватает"
+    name: Чего не хватает
     filters:
       or:
         - '!note["кем_был"]'
@@ -53,7 +53,7 @@ views:
       - file.name
       - formula.пусто
   - type: cards
-    name: "Карточки"
+    name: Карточки
     order:
       - file.name
       - formula.череп
@@ -61,9 +61,9 @@ views:
       - врождение
       - место
   - type: kanban
-    name: "Доска"
+    name: Доска
     groupBy:
-      property: note.статус
+      property: статус
       direction: ASC
     groupOrder:
       - черновик
