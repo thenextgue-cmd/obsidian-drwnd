@@ -1,0 +1,15 @@
+filters:
+  and:
+    - file.hasTag("позиция")
+views:
+  - type: table
+    name: Все позиции
+    order:
+      - file.name
+      - номер
+      - имя
+      - статус
+      - источник
+    sort:
+      - property: номер
+        direction: ASC
